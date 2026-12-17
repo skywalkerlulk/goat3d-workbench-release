@@ -1,0 +1,20 @@
+{
+  "purpose": "Chest and abdomen cross-sectional contour reference.",
+  "images_modified": false,
+  "raw_pointclouds_included": false,
+  "assets": [
+    {
+      "region": "cg_ag",
+      "view": "combined_cross_sectional_contours",
+      "file": "girth-overview.png",
+      "width": 4000,
+      "height": 813,
+      "sha256": "0b9520cf39a588b221801c9a8eac281deace85ff00f3a1c3042466c1ea3bf5a7",
+      "source_display": "Original combined chest and abdomen section points and fitted contour strip"
+    }
+  ],
+  "display_assets": [
+    "girth-overview.png"
+  ],
+  "active_image_copied_verbatim": true
+}

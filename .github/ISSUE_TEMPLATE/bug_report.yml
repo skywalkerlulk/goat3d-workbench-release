@@ -1,0 +1,28 @@
+name: Bug report / 问题反馈
+description: Report a reproducible software or geometry-processing problem.
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / 问题描述
+      description: Include what you expected and the actual result.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps / 复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and file / 环境与文件
+      description: Version, OS, browser, file format, units, up-axis, and any task error code. Model issues should include provider version and checkpoint checksum.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Minimal example / 最小示例
+      description: Attach only assets you are permitted to share. A screenshot or small procedural reproduction is often enough.

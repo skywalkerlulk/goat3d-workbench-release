@@ -1,0 +1,33 @@
+# Local dependencies and build products
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# User files, private examples, weights and inference results
+data/
+checkpoints/
+weights/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.sqlite
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Browser QA intermediates; deliberate documentation screenshots are tracked
+test-results/
+playwright-report/
+coverage/
